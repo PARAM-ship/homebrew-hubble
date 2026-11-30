@@ -1,6 +1,6 @@
 cask "hubble-md" do
-  version "0.3.5"
-  sha256 "6e9fadfa111222a6f9bdef580250116890683df291e572f2a089c258571b3928"
+  version "0.4.0"
+  sha256 "dac2107f8bc675814bd0e64494ff380e971f66ea9360aec92c6a354fc1e9882e"
 
   url "https://github.com/bholmesdev/hubble.md/releases/download/desktop-v#{version}/Hubble-#{version}-arm64.dmg"
   name "Hubble"
